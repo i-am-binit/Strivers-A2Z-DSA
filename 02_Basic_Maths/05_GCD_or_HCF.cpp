@@ -1,16 +1,16 @@
 /*
-Problem: Find GCD (Greatest Common Divisor) of Two Numbers
+Problem: Find the LCM (Least Common Multiple) of two numbers.
 
 Example:
 Input: 12 18
-Output: 6
+Output: 36
 
 Approach:
-1. Find the common divisors of both numbers.
-2. Identify the greatest common divisor.
-3. Return the GCD.
+1. Calculate the GCD of both numbers.
+2. Use the formula:
+   LCM(a, b) = (a * b) / GCD(a, b)
 
-Time Complexity: Depends on the approach.
+Time Complexity: O(log(min(a, b)))
 Space Complexity: O(1)
 */
 #include<bits/stdc++.h>
