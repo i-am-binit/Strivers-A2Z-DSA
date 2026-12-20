@@ -31,3 +31,55 @@ To be completed.
 Time Complexity: To be completed.
 Space Complexity: To be completed.
 */
+#include<bits/stdc++.h>
+using namespace std;
+
+bool is_Isomorphic(string s,string t){
+
+   if(s.length()!=t.length()){
+    return false;
+   }
+
+   unordered_map<char,char> mp1;
+   unordered_map<char,char> mp2;
+   
+   for(int i=0;i<s.length();i++){
+    if(mp1.find(s[i])!=mp1.end()){
+        if(t[i]!=mp1[s[i]]){
+            return false;
+        }
+    }
+    else{
+        mp1[s[i]]=t[i];
+    }
+
+    if(mp2.find(t[i])!=mp2.end()){
+    if(s[i]!=mp2[t[i]]){
+         return false;
+        }
+    }
+    else{
+        mp2[t[i]]=s[i];
+    }
+   }
+
+
+   return true;
+}
+
+int main(){
+
+    int t;
+    cin >> t;
+
+    while(t--){
+
+        string s,t;
+
+        cin >> s >> t;
+
+        cout << (is_Isomorphic(s,t) ? "True" : "False") << endl;
+    }
+
+    return 0;
+}
