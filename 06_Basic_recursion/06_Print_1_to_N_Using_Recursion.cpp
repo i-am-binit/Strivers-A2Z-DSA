@@ -46,7 +46,7 @@ int main(){
 
 
 /*
-Solution using Backtracking(print after the recursive call)
+Solution using Backtracking(print after the recursive call).
 
 just change function call by 
 print1_N(n,n);
