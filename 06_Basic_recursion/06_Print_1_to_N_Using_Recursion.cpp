@@ -38,7 +38,7 @@ int main(){
         int n;
         cin>>n;
         print1_N(n,1);
-        cou<<'\n';
+        cout<<'\n';
     }
 
     return 0;
